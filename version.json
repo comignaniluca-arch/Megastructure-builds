@@ -1,9 +1,9 @@
 {
- "version": 3,
- "notes": "Level 2, the shaft. Two new moves: bounce on nets, ride cables. Online board for best times.",
+ "version": 4,
+ "notes": "Level 2: four big structures to go in, on and around. A round tunnel, ring masts, a furnace and a crossed house.",
  "engine": "4.8.0",
  "shell": 1,
- "pack": "packs/3.pck",
- "size": 23263912,
- "sha256": "b197816c2b722b2c26d17108d723755d799c021a47403fcdca10b9465685b54c"
+ "pack": "packs/4.pck",
+ "size": 23642052,
+ "sha256": "e54cd582f33bf37fd4959042c0d07464c4146392f9af87010a64e002e8dc9073"
 }
