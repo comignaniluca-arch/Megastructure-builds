@@ -1,9 +1,9 @@
 {
- "version": 2,
- "notes": "New hands, settings, signs, and time runs with ghosts",
+ "version": 3,
+ "notes": "Level 2, the shaft. Two new moves: bounce on nets, ride cables. Online board for best times.",
  "engine": "4.8.0",
  "shell": 1,
- "pack": "packs/2.pck",
- "size": 19947888,
- "sha256": "660098c532e678724cc2dab445d5124b405c42a3a881595142b2ba25a2cc6eda"
+ "pack": "packs/3.pck",
+ "size": 23263912,
+ "sha256": "b197816c2b722b2c26d17108d723755d799c021a47403fcdca10b9465685b54c"
 }

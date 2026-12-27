@@ -16,4 +16,4 @@ If it does not run smoothly, press **F4** for a faster picture.
 2. Say what you think: what you expected, what happened, what you would change. **F9** marks a moment.
 3. Press **F8** again. The file is in `Documents/Megastructure feedback`. Send it to the person who invited you.
 
-The game records nothing before you press F8, except your moves in the current run, which are thrown away. It never sends anything by itself.
+The game records nothing before you press F8, except your moves in the current run, which are thrown away. It never sends a recording by itself. Only if you join the online board in the menu, it sends the name you choose, your best times and your ghosts.
