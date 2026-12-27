@@ -1,9 +1,9 @@
 {
- "version": 1,
- "notes": "First version that updates itself, with feedback recording (F8)",
+ "version": 2,
+ "notes": "New hands, settings, signs, and time runs with ghosts",
  "engine": "4.8.0",
  "shell": 1,
- "pack": "packs/1.pck",
- "size": 16014324,
- "sha256": "9b251dae9c157618f2d50c16b4bb540aab577ac6d82dc5c156137ac1902fa981"
+ "pack": "packs/2.pck",
+ "size": 19947888,
+ "sha256": "660098c532e678724cc2dab445d5124b405c42a3a881595142b2ba25a2cc6eda"
 }
